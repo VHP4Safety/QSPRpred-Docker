@@ -4,7 +4,7 @@ from importlib.metadata import metadata, packages_distributions, version
 
 import pystow
 import qsprpred
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from rdkit import Chem
 from rdkit.Chem.MolStandardize import rdMolStandardize
 
